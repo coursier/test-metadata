@@ -1,0 +1,243 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../sqlite-async/2.7.1/sqlite-async-2.7.1.module",
+    "group": "androidx.sqlite",
+    "module": "sqlite-async",
+    "version": "2.7.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.0",
+      "buildId:": "16257057"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite",
+          "version": {
+            "requires": "2.7.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.20"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite",
+          "version": {
+            "requires": "2.7.1"
+          },
+          "reason": "sqlite-async is in atomic group androidx.sqlite"
+        },
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite-framework",
+          "version": {
+            "requires": "2.7.1"
+          },
+          "reason": "sqlite-async is in atomic group androidx.sqlite"
+        },
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite-bundled",
+          "version": {
+            "requires": "2.7.1"
+          },
+          "reason": "sqlite-async is in atomic group androidx.sqlite"
+        },
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite-ktx",
+          "version": {
+            "requires": "2.7.1"
+          },
+          "reason": "sqlite-async is in atomic group androidx.sqlite"
+        },
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite-web",
+          "version": {
+            "requires": "2.7.1"
+          },
+          "reason": "sqlite-async is in atomic group androidx.sqlite"
+        }
+      ],
+      "files": [
+        {
+          "name": "sqlite-async.aar",
+          "url": "sqlite-async-android-2.7.1.aar",
+          "size": 7584,
+          "sha512": "77acb0d2a6de93b11906d32f0c7a58b0789d727bf13d193d916edd88578e96e68a4f65b10c42d30a1d23eac8f1af59aef387110739276af62a997c9e12eb7dfa",
+          "sha256": "2db62a0ae3b97d07385e0010aa3aaecfaab3fa8a1483beb2aac77e3d45028bff",
+          "sha1": "f0908d1f8dd813e27bf244905958b10b170b8d15",
+          "md5": "b430fe876c27e728349fc9732b139737"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite",
+          "version": {
+            "requires": "2.7.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.20"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite",
+          "version": {
+            "requires": "2.7.1"
+          },
+          "reason": "sqlite-async is in atomic group androidx.sqlite"
+        },
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite-framework",
+          "version": {
+            "requires": "2.7.1"
+          },
+          "reason": "sqlite-async is in atomic group androidx.sqlite"
+        },
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite-bundled",
+          "version": {
+            "requires": "2.7.1"
+          },
+          "reason": "sqlite-async is in atomic group androidx.sqlite"
+        },
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite-ktx",
+          "version": {
+            "requires": "2.7.1"
+          },
+          "reason": "sqlite-async is in atomic group androidx.sqlite"
+        },
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite-web",
+          "version": {
+            "requires": "2.7.1"
+          },
+          "reason": "sqlite-async is in atomic group androidx.sqlite"
+        }
+      ],
+      "files": [
+        {
+          "name": "sqlite-async.aar",
+          "url": "sqlite-async-android-2.7.1.aar",
+          "size": 7584,
+          "sha512": "77acb0d2a6de93b11906d32f0c7a58b0789d727bf13d193d916edd88578e96e68a4f65b10c42d30a1d23eac8f1af59aef387110739276af62a997c9e12eb7dfa",
+          "sha256": "2db62a0ae3b97d07385e0010aa3aaecfaab3fa8a1483beb2aac77e3d45028bff",
+          "sha1": "f0908d1f8dd813e27bf244905958b10b170b8d15",
+          "md5": "b430fe876c27e728349fc9732b139737"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencyConstraints": [
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite",
+          "version": {
+            "requires": "2.7.1"
+          },
+          "reason": "sqlite-async is in atomic group androidx.sqlite"
+        },
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite-framework",
+          "version": {
+            "requires": "2.7.1"
+          },
+          "reason": "sqlite-async is in atomic group androidx.sqlite"
+        },
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite-bundled",
+          "version": {
+            "requires": "2.7.1"
+          },
+          "reason": "sqlite-async is in atomic group androidx.sqlite"
+        },
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite-ktx",
+          "version": {
+            "requires": "2.7.1"
+          },
+          "reason": "sqlite-async is in atomic group androidx.sqlite"
+        },
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite-web",
+          "version": {
+            "requires": "2.7.1"
+          },
+          "reason": "sqlite-async is in atomic group androidx.sqlite"
+        }
+      ],
+      "files": [
+        {
+          "name": "sqlite-async-android-2.7.1-sources.jar",
+          "url": "sqlite-async-android-2.7.1-sources.jar",
+          "size": 7206,
+          "sha512": "5b97f613a1d3d69f8e03b4952d19b67d830813935ec55475664c96068949554cb9c333d3f60e4153e23de05cc731de0e4ec0ea596895e75f053df2e4716aa9f2",
+          "sha256": "0d56397cf089ff5b58b28d2001836744748cecaabd6204d994710a4f92d51b0e",
+          "sha1": "0436ee2516d20011bd9a48ec5aa24fb4d4598c08",
+          "md5": "7ae628582af38eca6235296a1df0e1cc"
+        }
+      ]
+    }
+  ]
+}
